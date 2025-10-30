@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>598</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* ========================================
+   VENTANA PRINCIPAL - ESTILO MODERNO
+   ======================================== */
+
+/* Ventana principal */
+QMainWindow {
+    background-color: #f5f7fa;
+}
+
+/* Widget central */
+QWidget#centralwidget {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #667eea,
+                                stop:1 #764ba2);
+}
+
+/* MenuBar */
+QMenuBar {
+    background-color: #ffffff;
+    color: #2d3748;
+    border-bottom: 2px solid #e2e8f0;
+    padding: 5px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+QMenuBar::item {
+    background: transparent;
+    padding: 8px 15px;
+    border-radius: 4px;
+    margin: 2px;
+}
+
+QMenuBar::item:selected {
+    background-color: #edf2f7;
+    color: #667eea;
+}
+
+QMenuBar::item:pressed {
+    background-color: #667eea;
+    color: white;
+}
+
+/* Menu desplegable */
+QMenu {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+QMenu::item {
+    padding: 10px 30px 10px 40px;
+    border-radius: 4px;
+    color: #2d3748;
+    font-size: 13px;
+}
+
+QMenu::item:selected {
+    background-color: #edf2f7;
+    color: #667eea;
+}
+
+QMenu::icon {
+    padding-left: 10px;
+    width: 24px;
+    height: 24px;
+}
+
+QMenu::separator {
+    height: 1px;
+    background: #e2e8f0;
+    margin: 5px 10px;
+}
+
+/* Texto &quot;Type Here&quot; placeholder */
+QLabel {
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 48px;
+    font-weight: 300;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>52</height>
+    </rect>
+   </property>
+   <property name="sizeIncrement">
+    <size>
+     <width>100</width>
+     <height>100</height>
+    </size>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>-1</pointsize>
+     <weight>62</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">/* ========================================
+   VENTANA PRINCIPAL - ESTILO MODERNO
+   ======================================== */
+
+/* Ventana principal */
+QMainWindow {
+    background-color: #f5f7fa;
+}
+
+/* Widget central */
+QWidget#centralwidget {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #667eea,
+                                stop:1 #764ba2);
+}
+
+/* MenuBar */
+QMenuBar {
+    background-color: #ffffff;
+    color: #2d3748;
+    border-bottom: 2px solid #e2e8f0;
+    padding: 5px;
+    font-size: 16px;  /* ✅ Aumentado de 14px a 16px */
+    font-weight: 500;
+}
+
+QMenuBar::item {
+    background: transparent;
+    padding: 8px 15px;
+    border-radius: 4px;
+    margin: 2px;
+}
+
+QMenuBar::item:selected {
+    background-color: #edf2f7;
+    color: #667eea;
+}
+
+QMenuBar::item:pressed {
+    background-color: #667eea;
+    color: white;
+}
+
+/* Menu desplegable */
+QMenu {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+QMenu::item {
+    padding: 10px 30px 10px 40px;
+    border-radius: 4px;
+    color: #2d3748;
+    font-size: 15px;  /* ✅ Aumentado de 13px a 15px */
+}
+
+QMenu::item:selected {
+    background-color: #edf2f7;
+    color: #667eea;
+}
+
+QMenu::icon {
+    padding-left: 10px;
+    width: 24px;
+    height: 24px;
+}
+
+QMenu::separator {
+    height: 1px;
+    background: #e2e8f0;
+    margin: 5px 10px;
+}
+
+/* Texto &quot;Type Here&quot; placeholder */
+QLabel {
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 48px;
+    font-weight: 300;
+}</string>
+   </property>
+   <widget class="QMenu" name="menuCat_logos">
+    <property name="geometry">
+     <rect>
+      <x>363</x>
+      <y>275</y>
+      <width>198</width>
+      <height>244</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>10</pointsize>
+     </font>
+    </property>
+    <property name="title">
+     <string>Catálogos</string>
+    </property>
+    <addaction name="actionProductos"/>
+    <addaction name="actionProveedores"/>
+    <addaction name="separator"/>
+    <addaction name="actionCerrar_sesi_n"/>
+   </widget>
+   <addaction name="menuCat_logos"/>
+  </widget>
+  <action name="actionProductos">
+   <property name="icon">
+    <iconset>
+     <normaloff>../resources/images/productos.png</normaloff>../resources/images/productos.png</iconset>
+   </property>
+   <property name="text">
+    <string>Productos</string>
+   </property>
+  </action>
+  <action name="actionProveedores">
+   <property name="icon">
+    <iconset>
+     <normaloff>../resources/images/2029946.png</normaloff>../resources/images/2029946.png</iconset>
+   </property>
+   <property name="text">
+    <string>Proveedores</string>
+   </property>
+  </action>
+  <action name="actionCerrar_sesi_n">
+   <property name="icon">
+    <iconset>
+     <normaloff>../resources/images/cerrarsesion.png</normaloff>../resources/images/cerrarsesion.png</iconset>
+   </property>
+   <property name="text">
+    <string>Cerrar sesión</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

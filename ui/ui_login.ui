@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>522</width>
+    <height>520</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* ===================================
+   DISEÑO MINIMALISTA ELEGANTE
+   ================================== */
+
+/* Ventana Principal */
+QMainWindow {
+    background-color: #ffffff;
+}
+
+QWidget#centralwidget {
+    background-color: #ffffff;
+}
+
+/* Panel de Login */
+QFrame, QWidget {
+    background-color: #ffffff;
+    border: none;
+}
+
+/* Labels */
+QLabel#label, QLabel#label_2 {
+    color: #1a202c;
+    font-size: 11px;
+    font-weight: 600;
+    background: transparent;
+    padding: 8px 5px 5px 5px;
+    letter-spacing: 0.5px;
+}
+
+/* Imagen de Perfil */
+QLabel#profile_image {
+    background: transparent;
+    border: none;
+}
+
+QLabel#profile_fondo {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #667eea,
+                                stop:1 #764ba2);
+    border-radius: 75px;
+}
+
+/* Campos de Entrada - AMBOS CON MISMO ESTILO */
+QLineEdit {
+    background-color: #ffffff;
+    border: none;
+    border-bottom: 2px solid #e2e8f0;
+    border-radius: 0px;
+    padding: 12px 5px;
+    padding-right: 5px;
+    font-size: 15px;
+    color: #2d3748;
+    selection-background-color: #667eea;
+}
+
+QLineEdit:focus {
+    border-bottom: 2px solid #667eea;
+    outline: none;
+}
+
+QLineEdit:hover {
+    border-bottom: 2px solid #cbd5e0;
+}
+
+/* Botón de Login */
+QPushButton#login_button {
+    background-color: #1a202c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+QPushButton#login_button:hover {
+    background-color: #2d3748;
+}
+
+QPushButton#login_button:pressed {
+    background-color: #000000;
+}
+
+/* Barra de Estado */
+QStatusBar {
+    background-color: #f7fafc;
+    color: #718096;
+    font-size: 10px;
+    border-top: 1px solid #e2e8f0;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLineEdit" name="username_input">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>220</y>
+      <width>231</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="placeholderText">
+     <string>Username</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="login_button">
+    <property name="geometry">
+     <rect>
+      <x>200</x>
+      <y>360</y>
+      <width>121</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>-1</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="text">
+     <string>LOGIN</string>
+    </property>
+    <property name="iconSize">
+     <size>
+      <width>20</width>
+      <height>20</height>
+     </size>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="username_input_2">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>280</y>
+      <width>231</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="echoMode">
+     <enum>QLineEdit::Password</enum>
+    </property>
+    <property name="placeholderText">
+     <string>Contraseña</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="profile_image">
+    <property name="geometry">
+     <rect>
+      <x>210</x>
+      <y>80</y>
+      <width>101</width>
+      <height>101</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>../resources/images/profile.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="profile_image_fondo">
+    <property name="geometry">
+     <rect>
+      <x>180</x>
+      <y>60</y>
+      <width>161</width>
+      <height>151</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>../resources/images/Imagen1.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>340</x>
+      <y>220</y>
+      <width>31</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>../resources/images/565431 (1).png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>340</x>
+      <y>280</y>
+      <width>31</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>../resources/images/unlocked-padlock-black-security-symbol_icon-icons.com_54444.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <zorder>username_input</zorder>
+   <zorder>login_button</zorder>
+   <zorder>username_input_2</zorder>
+   <zorder>profile_image_fondo</zorder>
+   <zorder>profile_image</zorder>
+   <zorder>label</zorder>
+   <zorder>label_2</zorder>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
